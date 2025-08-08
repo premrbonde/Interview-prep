@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/Interview-prep/static/css/main.5cf595bb.css",
+    "main.js": "/Interview-prep/static/js/main.e84b0fd3.js",
+    "static/js/239.aad82212.chunk.js": "/Interview-prep/static/js/239.aad82212.chunk.js",
+    "static/js/977.be6c9c6d.chunk.js": "/Interview-prep/static/js/977.be6c9c6d.chunk.js",
+    "static/js/732.986e6c47.chunk.js": "/Interview-prep/static/js/732.986e6c47.chunk.js",
+    "index.html": "/Interview-prep/index.html",
+    "main.5cf595bb.css.map": "/Interview-prep/static/css/main.5cf595bb.css.map",
+    "main.e84b0fd3.js.map": "/Interview-prep/static/js/main.e84b0fd3.js.map",
+    "239.aad82212.chunk.js.map": "/Interview-prep/static/js/239.aad82212.chunk.js.map",
+    "977.be6c9c6d.chunk.js.map": "/Interview-prep/static/js/977.be6c9c6d.chunk.js.map",
+    "732.986e6c47.chunk.js.map": "/Interview-prep/static/js/732.986e6c47.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5cf595bb.css",
+    "static/js/main.e84b0fd3.js"
+  ]
+}
